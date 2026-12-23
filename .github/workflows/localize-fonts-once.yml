@@ -28,7 +28,7 @@ jobs:
           css_path = root / "google-fonts.css"
           subprocess.run(["curl", "--fail", "--location", "--retry", "3", "-A", ua, css_url, "-o", str(css_path)], check=True)
           css = css_path.read_text()
-          urls = list(dict.fromkeys(re.findall(r"url\\((https://fonts\\.gstatic\\.com/[^)]+)\\)", css)))
+          urls = list(dict.fromkeys(re.findall(r"url\((https://fonts\.gstatic\.com/[^)]+)\)", css)))
           if not urls:
             raise RuntimeError("Google Fonts stylesheet did not contain downloadable WOFF2 assets")
           for i, url in enumerate(urls, 1):
@@ -41,10 +41,10 @@ jobs:
           css_path.write_text(css)
           index = Path("index.html")
           html = index.read_text()
-          html = re.sub(r'\\s*<link rel="preconnect" href="https://fonts\\.googleapis\\.com" />', "", html)
-          html = re.sub(r'\\s*<link rel="preconnect" href="https://fonts\\.gstatic\\.com" crossorigin />', "", html)
-          html = re.sub(r'\\s*<link\\s+href="https://fonts\\.googleapis\\.com/css2\\?[^"]+"\\s+rel="stylesheet"\\s*/>', "", html, flags=re.S)
-          html = html.replace("</head>", '    <link rel="stylesheet" href="/fonts/google-fonts.css" />\\n  </head>')
+          html = re.sub(r'\s*<link rel="preconnect" href="https://fonts\.googleapis\.com" />', "", html)
+          html = re.sub(r'\s*<link rel="preconnect" href="https://fonts\.gstatic\.com" crossorigin />', "", html)
+          html = re.sub(r'\s*<link\s+href="https://fonts\.googleapis\.com/css2\?[^"]+"\s+rel="stylesheet"\s*/>', "", html, flags=re.S)
+          html = html.replace("</head>", '    <link rel="stylesheet" href="/fonts/google-fonts.css" />\n  </head>')
           index.write_text(html)
           Path(".github/workflows/localize-fonts-once.yml").unlink()
           PY
