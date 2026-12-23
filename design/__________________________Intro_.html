@@ -1,0 +1,351 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Studio Moein | استودیو معین — خوش آمدید</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="b157343e34784ae2===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'studio-dark': '#161922',
+        'on-studio-dark': '#FFFFFF',
+        'light-primary': '#091426',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1E293B',
+        'light-on-primary-container': '#8590A6',
+        'light-secondary': '#5B5E67',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#DFE2ED',
+        'light-on-secondary-container': '#61646D',
+        'light-tertiary': '#001626',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#002B45',
+        'light-on-tertiary-container': '#2F96DB',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FBF8FA',
+        'light-on-background': '#1B1B1D',
+        'light-surface': '#FBF8FA',
+        'light-surface-dim': '#DCD9DB',
+        'light-surface-bright': '#FBF8FA',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F5F3F4',
+        'light-surface-container': '#F0EDEF',
+        'light-surface-container-high': '#EAE7E9',
+        'light-surface-container-highest': '#E4E2E3',
+        'light-on-surface': '#1B1B1D',
+        'light-surface-variant': '#E1E2E9',
+        'light-on-surface-variant': '#45474C',
+        'light-outline': '#75777D',
+        'light-outline-variant': '#C5C6CD',
+        'light-inverse-surface': '#303032',
+        'light-inverse-on-surface': '#F3F0F2',
+        'light-inverse-primary': '#BCC7DE',
+        'dark-primary': '#BCC7DE',
+        'dark-on-primary': '#263143',
+        'dark-primary-container': '#1E293B',
+        'dark-on-primary-container': '#8590A6',
+        'dark-secondary': '#C3C6D1',
+        'dark-on-secondary': '#2C3038',
+        'dark-secondary-container': '#454952',
+        'dark-on-secondary-container': '#B5B8C2',
+        'dark-tertiary': '#93CCFF',
+        'dark-on-tertiary': '#003351',
+        'dark-tertiary-container': '#002B45',
+        'dark-on-tertiary-container': '#2F96DB',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131315',
+        'dark-on-background': '#E4E2E3',
+        'dark-surface': '#131315',
+        'dark-surface-dim': '#131315',
+        'dark-surface-bright': '#39393A',
+        'dark-surface-container-lowest': '#0E0E0F',
+        'dark-surface-container-low': '#1B1B1D',
+        'dark-surface-container': '#1F1F21',
+        'dark-surface-container-high': '#2A2A2B',
+        'dark-surface-container-highest': '#353536',
+        'dark-on-surface': '#E4E2E3',
+        'dark-surface-variant': '#45474C',
+        'dark-on-surface-variant': '#C5C6CD',
+        'dark-outline': '#8F9097',
+        'dark-outline-variant': '#45474C',
+        'dark-inverse-surface': '#E4E2E3',
+        'dark-inverse-on-surface': '#303032',
+        'dark-inverse-primary': '#545F73',
+      },
+      borderRadius: {
+        'sm': '12px',
+        'DEFAULT': '16px',
+        'md': '20px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '72px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Baloo Bhaijaan 2"', 'sans-serif'],
+        'headline': ['"Baloo Bhaijaan 2"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"Fira Code"', 'monospace'],
+      },
+      fontSize: {
+        'latin-display': ['64px', { lineHeight: '72px', letterSpacing: '-1px', fontWeight: '800' }],
+        'latin-display-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg': ['52px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['32px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'display-md': ['40px', { lineHeight: '50px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['34px', { lineHeight: '44px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['20px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['17px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['17px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'reveal-enter': '700ms',
+        'hover-lift': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'reveal-enter': '0ms',
+        'hover-lift': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'reveal-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'hover-lift': 'cubic-bezier(0.16, 1, 0.3, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    .brand-wordmark {
+      font-family: 'Outfit', sans-serif;
+    }
+
+    @keyframes introReveal {
+      from {
+        opacity: 0;
+        transform: translateY(28px) scale(0.97);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+
+    @keyframes slowOrbit {
+      from { transform: translate(-50%, -50%) rotate(0deg); }
+      to { transform: translate(-50%, -50%) rotate(360deg); }
+    }
+
+    @keyframes slowOrbitReverse {
+      from { transform: translate(-50%, -50%) rotate(360deg); }
+      to { transform: translate(-50%, -50%) rotate(0deg); }
+    }
+
+    .intro-stagger {
+      animation: introReveal 450ms cubic-bezier(0.16, 1, 0.3, 1) both;
+      will-change: transform, opacity;
+    }
+    .delay-1 { animation-delay: 40ms; }
+    .delay-2 { animation-delay: 80ms; }
+    .delay-3 { animation-delay: 120ms; }
+    .delay-4 { animation-delay: 160ms; }
+    .delay-5 { animation-delay: 200ms; }
+
+    .orbit-ring-1 {
+      animation: slowOrbit 48s linear infinite;
+    }
+    .orbit-ring-2 {
+      animation: slowOrbitReverse 64s linear infinite;
+    }
+
+    /* Special Portal Transition on Enter */
+    .stage-transition {
+      transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 500ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .is-entering .stage-transition {
+      transform: scale(1.08);
+      opacity: 0;
+    }
+    .portal-curtain {
+      opacity: 0;
+      transform: scale(0.85);
+      pointer-events: none;
+      transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1),
+                  opacity 450ms cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .is-entering .portal-curtain {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .intro-stagger, .orbit-ring-1, .orbit-ring-2 {
+        animation: none;
+        opacity: 1;
+      }
+      .stage-transition, .portal-curtain {
+        transition: none;
+      }
+    }
+  </style>
+</head>
+<body id="intro-body" class="min-h-screen bg-studio-dark text-on-studio-dark font-body antialiased relative overflow-hidden flex flex-col justify-between">
+
+  <!-- Subtle Architectural Orbit Rings (No Sharp Edges, No Neon Blobs) -->
+  <div aria-hidden="true" class="pointer-events-none fixed inset-0 overflow-hidden">
+    <div class="orbit-ring-1 absolute top-1/2 left-1/2 w-[780px] h-[780px] rounded-full border border-dark-outline-variant/25"></div>
+    <div class="orbit-ring-2 absolute top-1/2 left-1/2 w-[540px] h-[540px] rounded-full border border-dark-outline-variant/40"></div>
+  </div>
+
+  <!-- Portal Transition Curtain Overlay -->
+  <div aria-hidden="true" class="portal-curtain fixed inset-0 z-50 bg-light-surface flex items-center justify-center">
+    <div class="flex flex-col items-center gap-gutter-md">
+      <div class="w-14 h-14 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+        <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">graphic_eq</span>
+      </div>
+      <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">در حال ورود به استودیو معین...</span>
+    </div>
+  </div>
+
+  <!-- Top Minimal Studio Bar -->
+  <header class="stage-transition relative z-10 max-w-7xl w-full mx-auto px-page-margin pt-gutter-xl flex items-center justify-between gap-gutter-md">
+    <div class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant">
+      <span class="w-2 h-2 rounded-full bg-dark-tertiary"></span>
+      <span class="font-label text-label-sm text-on-studio-dark" data-design-text-token="label-sm">آماده پذیرش پروژه‌های جدید</span>
+    </div>
+
+    <span class="hidden sm:inline-flex px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-mono text-mono-sm text-dark-on-surface-variant" dir="ltr" data-design-text-token="mono-sm">
+      VISUAL • AUDIO • MUSIC • 3D WEB
+    </span>
+  </header>
+
+  <!-- Main Centerpiece Hero Lockup -->
+  <main class="stage-transition relative z-10 max-w-4xl w-full mx-auto px-page-margin py-gutter-xl flex flex-col items-center text-center gap-gutter-lg">
+
+    <!-- Seamless Logo Mark -->
+    <div class="intro-stagger w-36 h-36 rounded-xl overflow-hidden bg-studio-dark border border-dark-outline-variant/60 shadow-2xl">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBCq5HO-heqR--9beEp3V9dGwjQymNA7RPZqWirn9hdW40jVL--QKabog7i2xWcRP8Tv4JC-yuNrLCjs0DQquCM_nonmqcn9rzKWlIy18aQcE0vxf1W3N_iZqxerIHMtLfL316ksM1B7624qLEEb7oaFFt93qn0Xt7qj4oftGPba6nSaBNV1BXwW7XA172Z3wEsoIbzQYruEyS4EAe6Gx3cEbxKd4MTFYHAQ3xQeJDrle4oqPQYK77_" alt="لوگوی رسمی استودیو معین" class="w-full h-full object-cover" data-stitch-original-src="32f516bf1e5fcabb===../../uploads/aakildjr9_kbxfa9dw4zia-aakildjryx7pjrc9p-35a473.png">
+    </div>
+
+    <!-- International Latin Brand Title -->
+    <div class="intro-stagger delay-1 flex flex-col items-center gap-gutter-xs">
+      <h1 class="brand-wordmark text-latin-display text-on-studio-dark tracking-tight" dir="ltr" data-design-text-token="latin-display">
+        Studio Moein
+      </h1>
+      <span class="font-label text-label-lg text-dark-tertiary" data-design-text-token="label-lg">
+        استودیو تخصصی تصویر، صدا، موسیقی و وب سه‌بعدی
+      </span>
+    </div>
+
+    <!-- Persian Description in Vazirmatn -->
+    <p class="intro-stagger delay-2 font-body text-body-lg text-dark-on-surface-variant max-w-2xl text-pretty" data-design-text-token="body-lg">
+      تولید یکپارچه بنر و تامنیل، نریشن استودیویی، آهنگ‌سازی با ترانه اختصاصی، تیزرهای تبلیغاتی و وب‌سایت‌های تعاملی سه‌بعدی — با استاندارد مهندسی و هویت بصری منسجم.
+    </p>
+
+    <!-- 5 Compact Capability Pills -->
+    <div class="intro-stagger delay-3 flex flex-wrap items-center justify-center gap-gutter-sm max-w-2xl">
+      <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-on-studio-dark" data-design-text-token="label-sm">بنر، پوستر و تامنیل</span>
+      <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-on-studio-dark" data-design-text-token="label-sm">تولید صدا و نریشن</span>
+      <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-on-studio-dark" data-design-text-token="label-sm">آهنگ با متن دلخواه</span>
+      <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-on-studio-dark" data-design-text-token="label-sm">تیزر و انیمیشن کوتاه</span>
+      <span class="px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container border border-dark-outline-variant font-label text-label-sm text-on-studio-dark" data-design-text-token="label-sm">طراحی سایت سه‌بعدی</span>
+    </div>
+
+    <!-- Primary Get Started CTA + Secondary Portfolio Link -->
+    <div class="intro-stagger delay-4 flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+      <a id="enter-studio-btn" href="../studio-moein-home/StudioMoeinHome.html" data-component-id="button-with-icon-dark" data-component-type="button" data-component-variant="with-icon" class="group inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-label text-label-lg shadow-2xl transition-transform duration-state-change ease-state-change hover:bg-on-studio-dark hover:-translate-y-0.5 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+        <span data-design-text-token="label-lg">شروع کنید و وارد استودیو شوید</span>
+        <span class="material-symbols-outlined text-title-md transition-transform duration-state-change group-hover:-translate-x-1" aria-hidden="true">arrow_back</span>
+      </a>
+
+      <a id="direct-portfolio-btn" href="../studio-moein-portfolio/StudioMoeinPortfolio.html" data-component-id="button-secondary-dark" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-dark-surface-container text-on-studio-dark border border-dark-outline-variant font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-dark-surface-container-high hover:-translate-y-0.5 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+        <span data-design-text-token="label-lg">مشاهده نمونه‌کارها</span>
+      </a>
+
+      <a id="direct-stores-btn" href="../studio-moein-stores/StudioMoeinStores.html" data-component-id="button-secondary-dark" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-dark-surface-container text-on-studio-dark border border-dark-outline-variant font-label text-label-lg transition-transform duration-state-change ease-state-change hover:bg-dark-surface-container-high hover:-translate-y-0.5 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary">
+        <span data-design-text-token="label-lg">فروشگاه‌ها و برندها</span>
+      </a>
+    </div>
+
+  </main>
+
+  <!-- Subtle Bottom Note -->
+  <footer class="stage-transition relative z-10 max-w-7xl w-full mx-auto px-page-margin pb-gutter-xl flex items-center justify-center">
+    <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">
+      نمونه‌کارهای صوتی، تصویری و سه‌بعدی استودیو در صفحه اصلی در دسترس است
+    </span>
+  </footer>
+
+  <script>
+    (function () {
+      const body = document.getElementById('intro-body');
+      const links = [
+        document.getElementById('enter-studio-btn'),
+        document.getElementById('direct-portfolio-btn'),
+        document.getElementById('direct-stores-btn')
+      ];
+
+      links.forEach((link) => {
+        if (!link) return;
+        link.addEventListener('click', (e) => {
+          e.preventDefault();
+          const targetHref = link.getAttribute('href');
+          body.classList.add('is-entering');
+          setTimeout(() => {
+            window.location.href = targetHref;
+          }, 560);
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>
