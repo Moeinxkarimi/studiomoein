@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { AudioWaveform, Pause, Play } from 'lucide-react';
 import type { AudioTrack } from '../data/studioData';
 import { audioEngine } from '../utils/audioEngine';
@@ -26,6 +26,7 @@ export function AudioStudioDeck({
   tracks,
   variant = 'home',
 }: AudioStudioDeckProps) {
+  const deckRef = useRef<HTMLDivElement>(null);
   const [playingId, setPlayingId] = useState<string | null>(null);
   const [elapsedMap, setElapsedMap] = useState<Record<string, number>>({});
 
@@ -63,6 +64,16 @@ export function AudioStudioDeck({
     }
   }, [tracks, playingId]);
 
+  // Keep the deck and its cards visible throughout playback. Reveal animations
+  // are one-shot; explicitly preserve their settled state during audio updates.
+  useEffect(() => {
+    if (!playingId || !deckRef.current) return;
+    deckRef.current.classList.add('is-revealed');
+    deckRef.current
+      .querySelectorAll('.reveal-up, .reveal-scale, .reveal-blur, .reveal-mask, .reveal-left, .reveal-right')
+      .forEach((element) => element.classList.add('is-revealed'));
+  }, [playingId]);
+
   const handleToggle = (track: AudioTrack) => {
     if (playingId === track.id) {
       audioEngine.stop();
@@ -77,6 +88,7 @@ export function AudioStudioDeck({
 
   return (
     <div
+      ref={deckRef}
       id="audio-studio"
       className="reveal-scale rounded-xl bg-studio-dark text-on-studio-dark p-gutter-lg md:p-gutter-xl shadow-xl flex flex-col gap-gutter-lg"
     >
