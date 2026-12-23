@@ -1,4 +1,20 @@
-import logoImage from '../assets/images/logo.webp';\nimport showreelStageImage from '../assets/images/showreel-stage.webp';\nimport portfolioThumbnailImage from '../assets/images/portfolio-thumbnail.webp';\nimport portfolioTeaserImage from '../assets/images/portfolio-teaser.webp';\nimport portfolioWeb3dImage from '../assets/images/portfolio-web3d.webp';\nimport portfolioPosterBrandImage from '../assets/images/portfolio-poster-brand.webp';\nimport portfolioMotionReelImage from '../assets/images/portfolio-motion-reel.webp';\nimport studioWorkspaceAboutImage from '../assets/images/studio-workspace-about.webp';\nimport awardTrophyStageImage from '../assets/images/award-trophy-stage.webp';\nimport brandAriaImage from '../assets/images/brand-aria.webp';\nimport brandRoyaImage from '../assets/images/brand-roya.webp';\nimport brandKaliberImage from '../assets/images/brand-kaliber.webp';\nimport brandMadarImage from '../assets/images/brand-madar.webp';\nimport brandNovaImage from '../assets/images/brand-nova.webp';\nimport brandFerekanseImage from '../assets/images/brand-ferekanse.webp';\n\nexport type PageRoute = 'intro' | 'home' | 'portfolio' | 'stores' | 'awards' | 'about';
+import logoImage from '../assets/images/logo.webp';
+import showreelStageImage from '../assets/images/showreel-stage.webp';
+import portfolioThumbnailImage from '../assets/images/portfolio-thumbnail.webp';
+import portfolioTeaserImage from '../assets/images/portfolio-teaser.webp';
+import portfolioWeb3dImage from '../assets/images/portfolio-web3d.webp';
+import portfolioPosterBrandImage from '../assets/images/portfolio-poster-brand.webp';
+import portfolioMotionReelImage from '../assets/images/portfolio-motion-reel.webp';
+import studioWorkspaceAboutImage from '../assets/images/studio-workspace-about.webp';
+import awardTrophyStageImage from '../assets/images/award-trophy-stage.webp';
+import brandAriaImage from '../assets/images/brand-aria.webp';
+import brandRoyaImage from '../assets/images/brand-roya.webp';
+import brandKaliberImage from '../assets/images/brand-kaliber.webp';
+import brandMadarImage from '../assets/images/brand-madar.webp';
+import brandNovaImage from '../assets/images/brand-nova.webp';
+import brandFerekanseImage from '../assets/images/brand-ferekanse.webp';
+
+export type PageRoute = 'intro' | 'home' | 'portfolio' | 'stores' | 'awards' | 'about';
 
 export const STUDIO_MEDIA = {
   logo: logoImage,
