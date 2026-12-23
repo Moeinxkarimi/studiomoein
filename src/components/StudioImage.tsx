@@ -6,9 +6,10 @@ interface StudioImageProps {
   alt: string;
   className?: string;
   fallbackLabel?: string;
+  loading?: 'eager' | 'lazy';
 }
 
-export function StudioImage({ src, alt, className = '', fallbackLabel }: StudioImageProps) {
+export function StudioImage({ src, alt, className = '', fallbackLabel, loading = 'lazy' }: StudioImageProps) {
   const [failed, setFailed] = useState(false);
 
   useEffect(() => {
@@ -37,6 +38,9 @@ export function StudioImage({ src, alt, className = '', fallbackLabel }: StudioI
       src={src}
       alt={alt}
       referrerPolicy="no-referrer"
+      loading={loading}
+      decoding="async"
+      fetchPriority={loading === 'eager' ? 'high' : 'auto'}
       onError={() => setFailed(true)}
       className={className}
     />
