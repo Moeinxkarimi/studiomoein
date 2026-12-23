@@ -1,4 +1,5 @@
 import { useEffect, useState, type FormEvent } from 'react';
+import { createPortal } from 'react-dom';
 import {
   ArrowLeft,
   AtSign,
@@ -627,7 +628,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
       </section>
 
       {/* Showreel Interactive Preview Modal */}
-      {showreelOpen && (
+      {showreelOpen && createPortal(
         <div
           role="dialog"
           aria-modal="true"
@@ -693,7 +694,8 @@ export function HomePage({ onNavigate }: HomePageProps) {
               </div>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
     </>
   );
