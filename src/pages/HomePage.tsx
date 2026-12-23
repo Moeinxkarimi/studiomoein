@@ -157,6 +157,7 @@ export function HomePage({ onNavigate }: HomePageProps) {
           <StudioImage
             src={STUDIO_MEDIA.showreelStage}
             alt="میز تولید محتوای استودیو معین با میکروفون استودیویی و مانیتور طراحی سه‌بعدی"
+            loading="eager"
             className="mask-inner-media w-full h-[300px] sm:h-[380px] md:h-[460px] object-cover opacity-85"
             fallbackLabel="شورریل ۲۰۲۵ استودیو معین"
           />
