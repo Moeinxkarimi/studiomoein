@@ -68,10 +68,33 @@ export function StoresPage({ onNavigate }: StoresPageProps) {
     return matchesCat && matchesQuery;
   });
 
-  const handleCopyPromo = (code: string) => {
-    if (navigator.clipboard) {
-      navigator.clipboard.writeText(code).catch(() => {});
+  const handleCopyPromo = async (code: string) => {
+    let copied = false;
+
+    try {
+      if (navigator.clipboard?.writeText) {
+        await navigator.clipboard.writeText(code);
+        copied = true;
+      } else {
+        const textarea = document.createElement('textarea');
+        textarea.value = code;
+        textarea.setAttribute('readonly', '');
+        textarea.style.position = 'fixed';
+        textarea.style.opacity = '0';
+        document.body.appendChild(textarea);
+        textarea.select();
+        copied = document.execCommand('copy');
+        document.body.removeChild(textarea);
+      }
+    } catch {
+      copied = false;
     }
+
+    if (!copied) {
+      setCopiedCode(null);
+      return;
+    }
+
     setCopiedCode(code);
     window.setTimeout(() => {
       setCopiedCode((curr) => (curr === code ? null : curr));
