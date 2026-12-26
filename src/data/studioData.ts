@@ -7,45 +7,41 @@ import portfolioPosterBrandImage from '../assets/images/portfolio-poster-brand.w
 import portfolioMotionReelImage from '../assets/images/portfolio-motion-reel.webp';
 import studioWorkspaceAboutImage from '../assets/images/studio-workspace-about.webp';
 import awardTrophyStageImage from '../assets/images/award_trophy_stage_1798052928746.jpg';
-import brandAriaImage from '../assets/images/brand-aria.svg';
 import brandRoyaImage from '../assets/images/brand-roya.webp';
-import brandKaliberImage from '../assets/images/brand-kaliber.svg';
-import brandMadarImage from '../assets/images/brand-madar.svg';
 import brandNovaImage from '../assets/images/brand-nova.webp';
-import brandFerekanseImage from '../assets/images/brand-ferekanse.svg';
 
 export type PageRoute = 'intro' | 'home' | 'portfolio' | 'stores' | 'awards' | 'about';
 
 export const STUDIO_MEDIA = {
-  logo: 'studioLogo',
+  logo: studioLogo,
   showreelStage:
-    'showreelStageImage',
+    showreelStageImage,
   portfolioThumbnail:
-    'portfolioThumbnailImage',
+    portfolioThumbnailImage,
   portfolioTeaser:
-    'portfolioTeaserImage',
+    portfolioTeaserImage,
   portfolioWeb3d:
-    'portfolioWeb3dImage',
+    portfolioWeb3dImage,
   portfolioPosterBrand:
-    'portfolioPosterBrandImage',
+    portfolioPosterBrandImage,
   portfolioMotionReel:
-    'portfolioMotionReelImage',
+    portfolioMotionReelImage,
   studioWorkspaceAbout:
-    'studioWorkspaceAboutImage',
+    studioWorkspaceAboutImage,
   awardTrophyStage:
-    'awardTrophyStageImage',
+    awardTrophyStageImage,
   brandAria:
-    'brandAriaImage',
+    'https://lh3.googleusercontent.com/aida/ALJJyrApkqqMD32Gwos-PHNf5eQVJ1H95uv2w8KA1cq-17ktVgN8PYR-2V-U61yCUwTY2GqeAO1rpvqgwFguSc0pWx4rZSIBzuEY4Trm17xFHkBXdzUPEStdI0CrXw8OS3mf4rxOeSQMDZ5_xAELek1IvoyHMugvVdXTMfKv6_CMpmfVXAzEoAJA23x_ZUrsWJl4nP5w0mkO3HSQXCC8vqNGE7bDKFcxEwb2Q0YQlqZOZgl6pNbUZpmp5FJzUQ',
   brandRoya:
-    'brandRoyaImage',
+    brandRoyaImage,
   brandKaliber:
-    'brandKaliberImage',
+    'https://lh3.googleusercontent.com/aida/ALJJyrAuuHx_V_A86JFWBa7wAU_yDn7bYPiAHGU__qzO-1LqPN-g6_kUpdzytfDwJ6nJGp-XK1VhJ1d94TEj-qGsUJ8FXWCCLs0PEqacrsNLC5ZO35onI2sYOZ5e_GolWIwq5tNB6lk1L8UEKUDEY_Aqted7Xduuy8sHWbR_QEnpnJ0XGsEK2BTP__JGtZvCUGSa1D3f_Qf96phIzdYMTQJh3jp2rmQUWK6efvayJJ5Jk1hR94XTn4X-62p6YYZXHQ',
   brandMadar:
-    'brandMadarImage',
+    'https://lh3.googleusercontent.com/aida/ALJJyrDo0inB5OFmEJI2Mtqas4cUW3FKR9Fgp-S1M2sk0The0lbc7xQyJxYf5oQc1hys5jpAV4tGx5BH9m0NXizpuWQyn7o28TZkHwJHdb8f-Tcu0ywSOoO7CegG02ZQFw0PrmNKACd1XMzzQnM-Ikmz71aWXDiQiZR8o-zGswYxPECkh_eXcyehjumw0uC_cRBtzm2Fw07wShw41mvW8W9VGlD6JR0hTQBBLtK7SpIva6On_MoG0bAdvFfOCxs',
   brandNova:
-    'brandNovaImage',
+    brandNovaImage,
   brandFerekanse:
-    'brandFerekanseImage',
+    'https://lh3.googleusercontent.com/aida/ALJJyrAV_s3F-i3HoIJJdaM_cXglerCGNnSOtfm9kL7cR-aAOhmsVU9Ytqn-1g-0YyhS5vlSl6sjcQDG5tbFNJxIdPX95X9zUBdGzTtG9xlSDcKM3eeFRO8B-X8lSTu5CTSFcAvSOqCm3hy57q2IoxRxpqHHiM2cigldkKM6yy36KVtTtNtsdwNXw7TJTX7GAQw91U7tiuNZS6Gr1sXre9AfIeZYMeqw0M7zuRmPPtw8sd_6_3A9di3X_6CQop6AzWSe',
 } as const;
 
 export const RUBIKA_URL = 'https://rubika.ir/StudioMoein_ir';
