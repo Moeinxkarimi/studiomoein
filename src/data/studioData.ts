@@ -1,4 +1,4 @@
-import studioLogo from '../assets/images/logo.webp';
+import logoImage from '../assets/images/logo.webp';
 import showreelStageImage from '../assets/images/showreel-stage.webp';
 import portfolioThumbnailImage from '../assets/images/portfolio-thumbnail.webp';
 import portfolioTeaserImage from '../assets/images/portfolio-teaser.webp';
@@ -6,18 +6,17 @@ import portfolioWeb3dImage from '../assets/images/portfolio-web3d.webp';
 import portfolioPosterBrandImage from '../assets/images/portfolio-poster-brand.webp';
 import portfolioMotionReelImage from '../assets/images/portfolio-motion-reel.webp';
 import studioWorkspaceAboutImage from '../assets/images/studio-workspace-about.webp';
-import awardTrophyStageImage from '../assets/images/award_trophy_stage_1798052928746.jpg';
+import awardTrophyStageImage from '../assets/images/award-trophy-stage.webp';
+import brandAriaImage from '../assets/images/brand-aria.webp';
 import brandRoyaImage from '../assets/images/brand-roya.webp';
+import brandKaliberImage from '../assets/images/brand-kaliber.webp';
+import brandMadarImage from '../assets/images/brand-madar.webp';
 import brandNovaImage from '../assets/images/brand-nova.webp';
-import brandAriaImage from '../assets/images/brand-aria.svg';
-import brandKaliberImage from '../assets/images/brand-kaliber.svg';
-import brandMadarImage from '../assets/images/brand-madar.svg';
-import brandFerekanseImage from '../assets/images/brand-ferekanse.svg';
-
+import brandFerekanseImage from '../assets/images/brand-ferekanse.webp';
 export type PageRoute = 'intro' | 'home' | 'portfolio' | 'stores' | 'awards' | 'about';
 
 export const STUDIO_MEDIA = {
-  logo: studioLogo,
+  logo: logoImage,
   showreelStage:
     showreelStageImage,
   portfolioThumbnail:
