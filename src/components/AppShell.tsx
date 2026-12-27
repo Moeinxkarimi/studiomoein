@@ -83,9 +83,9 @@ export function AppShell({ currentRoute, onNavigate, children }: AppShellProps) 
           >
             <div className="w-9 h-9 md:w-11 md:h-11 rounded-full bg-studio-dark overflow-hidden flex items-center justify-center shrink-0">
               <StudioImage
-                src={STUDIO_MEDIA.logo}
+                src={STUDIO_MEDIA.brandMark}
                 alt="لوگوی استودیو معین"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain p-1"
                 fallbackLabel="SM"
               />
             </div>
@@ -217,9 +217,9 @@ export function AppShell({ currentRoute, onNavigate, children }: AppShellProps) 
               className="w-12 h-12 md:w-16 md:h-16 rounded-lg overflow-hidden bg-studio-dark border border-dark-outline-variant shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-primary"
             >
               <StudioImage
-                src={STUDIO_MEDIA.logo}
+                src={STUDIO_MEDIA.brandMark}
                 alt="لوگوی رسمی استودیو معین"
-                className="w-full h-full object-cover"
+                className="w-full h-full object-contain p-1"
                 fallbackLabel="SM"
               />
             </button>
