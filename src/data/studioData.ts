@@ -16,7 +16,7 @@ import brandFerekanseImage from '../assets/images/brand-ferekanse.webp';
 export type PageRoute = 'intro' | 'home' | 'portfolio' | 'stores' | 'awards' | 'about';
 
 export const STUDIO_MEDIA = {
-  logo: logoImage,
+  logo: './studio-moein-mark.svg',
   brandMark: './studio-moein-mark.svg',
   showreelStage:
     showreelStageImage,
