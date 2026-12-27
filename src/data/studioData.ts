@@ -17,7 +17,7 @@ export type PageRoute = 'intro' | 'home' | 'portfolio' | 'stores' | 'awards' | '
 
 export const STUDIO_MEDIA = {
   logo: logoImage,
-  brandMark: '/studio-moein-mark.svg',
+  brandMark: './studio-moein-mark.svg',
   showreelStage:
     showreelStageImage,
   portfolioThumbnail:
