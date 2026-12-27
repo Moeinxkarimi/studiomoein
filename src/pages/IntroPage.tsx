@@ -72,7 +72,7 @@ export function IntroPage({ onEnter }: IntroPageProps) {
       {/* Main Centerpiece Hero Lockup */}
       <main className="stage-transition relative z-10 max-w-4xl w-full mx-auto px-gutter-md md:px-page-margin py-gutter-xl flex flex-col items-center text-center gap-gutter-lg">
         {/* Seamless Logo Mark */}
-        <div className="intro-aperture w-full max-w-[420px] aspect-square rounded-2xl overflow-hidden bg-studio-dark border border-dark-outline-variant/60 shadow-2xl">
+        <div className="intro-aperture w-28 h-28 md:w-36 md:h-36 rounded-xl overflow-hidden bg-studio-dark border border-dark-outline-variant/60 shadow-xl">
           <StudioImage
             src={STUDIO_MEDIA.logo}
             alt="لوگوی رسمی استودیو معین"
