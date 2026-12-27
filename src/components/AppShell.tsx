@@ -85,6 +85,7 @@ export function AppShell({ currentRoute, onNavigate, children }: AppShellProps) 
               <StudioImage
                 src={STUDIO_MEDIA.brandMark}
                 alt="لوگوی استودیو معین"
+                loading="eager"
                 className="w-full h-full object-contain p-1"
                 fallbackLabel="SM"
               />
