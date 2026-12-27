@@ -1,4 +1,4 @@
-import logoImage from '../assets/images/studio_logo_1798052924383.jpg';
+import logoImage from '../assets/images/studio-moein-logo.jpg';
 import showreelStageImage from '../assets/images/showreel_stage_1798052927785.jpg';
 import portfolioThumbnailImage from '../assets/images/portfolio_thumbnail_1798052928844.jpg';
 import portfolioTeaserImage from '../assets/images/portfolio_teaser_1798052927919.jpg';
