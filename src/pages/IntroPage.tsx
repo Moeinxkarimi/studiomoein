@@ -76,6 +76,7 @@ export function IntroPage({ onEnter }: IntroPageProps) {
           <StudioImage
             src={STUDIO_MEDIA.logo}
             alt="لوگوی رسمی استودیو معین"
+            loading="eager"
             className="w-full h-full object-contain"
             fallbackLabel="Studio Moein"
           />
