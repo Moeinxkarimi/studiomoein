@@ -81,12 +81,12 @@ export function AppShell({ currentRoute, onNavigate, children }: AppShellProps) 
             onClick={() => handleNavClick('home')}
             className="flex items-center gap-gutter-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-full pl-gutter-sm shrink-0 text-right"
           >
-            <div className="w-12 h-10 md:w-14 md:h-11 rounded-lg bg-studio-dark overflow-hidden flex items-center justify-center shrink-0">
+            <div className="w-10 h-10 md:w-11 md:h-11 rounded-xl bg-studio-dark overflow-hidden flex items-center justify-center shrink-0">
               <StudioImage
                 src={STUDIO_MEDIA.brandMark}
                 alt="لوگوی استودیو معین"
                 loading="eager"
-                className="w-full h-full object-contain p-1"
+                className="w-full h-full object-contain"
                 fallbackLabel="SM"
               />
             </div>
